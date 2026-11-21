@@ -1,11 +1,11 @@
 class Directgate < Formula
   desc "DirectGate secure remote agent"
   homepage "https://github.com/directgate/directgate"
-  url "https://pkg.directgate.io/brew/directgate-1.0.22.tar.gz"
-  version "1.0.22"
-  sha256 "318c669fef5c313c8b344cefc679d92b7721d2a6be61f6b19175a9f0790d5a68"
+  url "https://pkg.directgate.io/brew/directgate-1.0.23.tar.gz"
+  version "1.0.23"
+  sha256 "1c562e97c6ce4a6d3eeaa8802c9871b2f86a7885e2d69875ecbeee44e97b1ba6"
   license "GPL-3.0-or-later"
-  revision 7
+
 
   depends_on "cmake" => :build
   depends_on "pkg-config" => :build
@@ -16,7 +16,7 @@ class Directgate < Formula
 
   resource "libdatachannel" do
     url "https://pkg.directgate.io/brew/libdatachannel-6b1e2e620f1e.tar.gz"
-    sha256 "4345b368f261dad6c3c32f1f1d774e6eccaaaeacdc8d164dede01efeee67dea9"
+    sha256 "e8cb1a903b5f7f056c217892dd0240ab8b9ddf055da06803458ceca12567da2b"
   end
 
   def install
