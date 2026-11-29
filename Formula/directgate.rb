@@ -3,9 +3,9 @@ class Directgate < Formula
   homepage "https://github.com/directgate/directgate"
   url "https://pkg.directgate.io/brew/directgate-1.0.23.tar.gz"
   version "1.0.23"
-  sha256 "1c562e97c6ce4a6d3eeaa8802c9871b2f86a7885e2d69875ecbeee44e97b1ba6"
+  sha256 "c553f7de7b9d9e7a40116592d9fac751eea884fc7311fb03de2181e29b58bd29"
   license "GPL-3.0-or-later"
-
+  revision 1
 
   depends_on "cmake" => :build
   depends_on "pkg-config" => :build
@@ -16,7 +16,7 @@ class Directgate < Formula
 
   resource "libdatachannel" do
     url "https://pkg.directgate.io/brew/libdatachannel-6b1e2e620f1e.tar.gz"
-    sha256 "e8cb1a903b5f7f056c217892dd0240ab8b9ddf055da06803458ceca12567da2b"
+    sha256 "a8d1fc4933f34e608bc12ae1d46e5bdc32d2b9445d6368fa6509a65055495170"
   end
 
   def install
