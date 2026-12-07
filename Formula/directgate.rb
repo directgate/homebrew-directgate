@@ -3,9 +3,9 @@ class Directgate < Formula
   homepage "https://github.com/directgate/directgate"
   url "https://pkg.directgate.io/brew/directgate-1.0.23.tar.gz"
   version "1.0.23"
-  sha256 "c553f7de7b9d9e7a40116592d9fac751eea884fc7311fb03de2181e29b58bd29"
+  sha256 "ba144767b08d966ff8c180285c6c0c93d5643c1f0191c3d6f50a75d5ed374458"
   license "GPL-3.0-or-later"
-  revision 1
+  revision 2
 
   depends_on "cmake" => :build
   depends_on "pkg-config" => :build
@@ -16,7 +16,7 @@ class Directgate < Formula
 
   resource "libdatachannel" do
     url "https://pkg.directgate.io/brew/libdatachannel-6b1e2e620f1e.tar.gz"
-    sha256 "a8d1fc4933f34e608bc12ae1d46e5bdc32d2b9445d6368fa6509a65055495170"
+    sha256 "48afd52366142af63b38335ebb9d2f76c8158b8e1fb478a91b408f4470a32752"
   end
 
   def install
@@ -36,7 +36,7 @@ class Directgate < Formula
            "-DOPENSSL_ROOT_DIR=#{Formula["openssl@3"].opt_prefix}"
     system "cmake", "--build", "build"
 
-    bin.install "build/directgate", "build/dgcli"
+    bin.install "build/directgate", "build/dg"
     doc.install "README.md", "LICENSE", "pkg/CHANGELOG.md"
   end
 
@@ -67,6 +67,6 @@ class Directgate < Formula
   end
 
   test do
-    assert_match "Usage", shell_output("#{bin}/dgcli -h 2>&1")
+    assert_match "Usage", shell_output("#{bin}/dg -h 2>&1")
   end
 end
